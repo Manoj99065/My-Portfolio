@@ -1389,3 +1389,102 @@
             font-size: 1.4rem;
         }
     }
+    /* ============================================= */
+    /* 🔥 EMERGENCY FIX – OVERRIDE LIVE ISSUES       */
+    /* ============================================= */
+    /* Fix body overflow */
+    
+    body {
+        overflow-y: auto !important;
+        overflow-x: hidden !important;
+    }
+    /* Fix nav position – keep it at bottom */
+    
+    .nav {
+        bottom: 2rem !important;
+        width: min(40rem, 92%) !important;
+    }
+    /* Fix section height – allow scrolling */
+    
+    .section {
+        height: 100% !important;
+        min-height: 100vh !important;
+        overflow-y: auto !important;
+        padding-bottom: 12rem !important;
+    }
+    /* Fix home info translation */
+    
+    .home-info,
+    .about-info {
+        transform: translateY(0) !important;
+    }
+    /* Fix contact heading */
+    
+    .contact .title {
+        transform: translateY(0) !important;
+    }
+    /* Fix font sizes on laptops */
+    
+    @media screen and (max-width: 1200px) {
+        html {
+            font-size: 55% !important;
+        }
+        .home-info h1 {
+            font-size: 6.5rem !important;
+        }
+        .home-info h3 {
+            font-size: 3.5rem !important;
+        }
+        .desc {
+            font-size: 2rem !important;
+        }
+        .img-box {
+            width: 25vw !important;
+            height: 25vw !important;
+            max-width: 30rem !important;
+            max-height: 30rem !important;
+        }
+        .section {
+            padding: 0 6% 12rem !important;
+            height: 100% !important;
+            min-height: 100vh !important;
+            overflow-y: auto !important;
+        }
+    }
+    /* Fix for smaller laptops */
+    
+    @media screen and (max-width: 992px) {
+        html {
+            font-size: 52% !important;
+        }
+        .home-info h1 {
+            font-size: 5rem !important;
+        }
+        .home-info h3 {
+            font-size: 3rem !important;
+        }
+        .desc {
+            font-size: 1.8rem !important;
+        }
+    }
+    /* Fix mobile */
+    
+    @media screen and (max-width: 768px) {
+        html {
+            font-size: 50% !important;
+        }
+        .home-info h1 {
+            font-size: 4rem !important;
+        }
+        .home-info h3 {
+            font-size: 2.4rem !important;
+        }
+        .desc {
+            font-size: 1.6rem !important;
+        }
+        .nav {
+            bottom: 1.5rem !important;
+            width: 92% !important;
+            padding: 1.2rem 0 !important;
+        }
+    }
