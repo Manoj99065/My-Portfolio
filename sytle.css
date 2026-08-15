@@ -8,7 +8,7 @@
         outline: none;
         font-family: "Poppins", sans-serif;
     }
-    
+
      :root {
         --nav-bg-color: rgba(255, 255, 255, .1);
         --bg-color: #171f2b;
@@ -18,35 +18,35 @@
         --white-color: #fff;
         --tab-list-color: #7c8594;
     }
-    
+
      ::selection {
         background: var(--main-color);
         color: var(--bg-color);
     }
-    
+
      ::-webkit-scrollbar {
         width: .5rem;
     }
-    
+
      ::-webkit-scrollbar-thumb {
         background: var(--main-color);
         border-radius: 1rem;
     }
-    
+
      ::placeholder {
         color: var(--white-color);
     }
-    
+
     html {
         font-size: 62.5%;
     }
-    
+
     body {
         color: var(--white-color);
         overflow: hidden;
     }
     /* background: seagreen; } */
-    
+
     p {
         font-size: 1.6rem;
     }
@@ -63,7 +63,7 @@
             animation: animate-nav 1s ease forwards;
             animation-delay: 1s;
         } */
-    
+
     .nav {
         position: fixed;
         bottom: 6rem;
@@ -82,13 +82,13 @@
         box-shadow: 0 0.8rem 3rem rgba(0, 0, 0, 0.5);
         border: 1px solid rgba(255, 255, 255, 0.06);
     }
-    
+
     .nav-list {
         display: flex;
         justify-content: space-evenly;
         /* position: relative; font-size: 3rem; cursor: pointer; transition: 0.3s; width: 100%; padding: 0 2rem; */
     }
-    
+
     .nav-list li {
         position: relative;
         display: flex;
@@ -96,12 +96,12 @@
         cursor: pointer;
         transition: .3s;
     }
-    
+
     .nav-list li:hover,
     .nav-list li.active {
         color: var(--main-color);
     }
-    
+
     .tooltip {
         position: absolute;
         top: -4rem;
@@ -118,14 +118,14 @@
         opacity: 0;
         transition: .3s;
     }
-    
+
     .nav-list li:hover .tooltip,
     .a:hover .tooltip,
     .portfolio-item:hover.work-info {
         visibility: visible;
         opacity: 1;
     }
-    
+
     .container {
         width: 100vw;
         height: 100vh;
@@ -143,7 +143,7 @@
             transition: 2s;
             animation: animate-cube 4s ease-in-out backward;
         } */
-    
+
     .box {
         position: relative;
         width: 100%;
@@ -151,7 +151,7 @@
         transform-style: preserve-3d;
         transform-origin: 50% 50% -50vw;
         transform: rotateY(0deg);
-        transition: 1s;
+        transition: 0s;
         /* instant switching */
         animation: none;
         /* no initial spin */
@@ -159,13 +159,13 @@
         /* transition: none !important; */
         animation: none;
     }
-    
+
     .box {
         transition: 0s;
         animation: none;
         /* or remove it */
     }
-    
+
     @keyframes animate-nav {
         from {
             opacity: 0;
@@ -176,7 +176,7 @@
             transform: translateX(-50%) translateY(0);
         }
     }
-    
+
     .section {
         position: absolute;
         width: 100%;
@@ -186,81 +186,81 @@
         backface-visibility: hidden;
         /* display: none; */
     }
-    
+
     .contact .title {
         transform: translateY(3cm);
         /* moves only the heading down 3cm */
     }
-    
+
     .section:nth-child(even) {
         background: var(--second-bg-color);
     }
-    
+
     .section.about {
         transform: translateX(50vw) translateZ(-50vw) rotateY(90deg);
     }
-    
+
     .section.resume {
         transform: translateZ(-100vw)rotateY(-180deg);
         transform-origin: 50%;
     }
-    
+
     .section.portfolio {
         transform: translateX(-50vw) translateZ(-50vw) rotateY(-90deg);
         /* display: flex; */
     }
-    
+
     .section.contact {
         visibility: hidden;
         transition-delay: none;
     }
-    
+
     .section.contact.active {
         visibility: visible;
     }
-    
+
     .section.contact.action-contact {
         transition-delay: 1.5s;
     }
-    
+
     .section.contact.action-contact .active {
         transition-delay: 1s;
     }
-    
+
     .home,
     .about {
         display: flex;
         align-items: center;
         gap: 5rem;
     }
-    
+
     .home-info h1 {
         font-size: 8rem;
         color: var(--main-color);
         line-height: 1.3;
     }
-    
+
     .home-info h3 {
         font-size: 3.8rem;
         font-weight: 500;
     }
-    
+
     .about-info {
         margin-top: 4cm;
     }
-    
+
     .desc {
         margin: 5rem 0 2rem;
         font-size: 2.2rem;
         /* or 2rem, 2.5rem – choose what looks best */
         line-height: 1.1;
     }
-    
+
     .home-info .btn-sci {
         display: flex;
         align-items: center;
     }
-    
+
     .btn {
         display: inline-flex;
         padding: 1.2rem 3rem;
@@ -273,19 +273,19 @@
         transition: .3s;
         margin-top: 0cm;
     }
-    
+
     .btn:hover {
         box-shadow: none;
     }
-    
+
     .home-info .btn-sci .sci {
         margin-left: 2rem;
     }
-    
+
     .home-info {
         transform: translateY(-3cm);
     }
-    
+
     .home-info .btn-sci .sci a {
         position: relative;
         display: inline-flex;
@@ -297,7 +297,7 @@
         margin: 0.8rem;
         transition: .3s;
     }
-    
+
     .home-info .btn-sci .sci a:hover {
         background: var(--main-color);
         color: var(--bg-color);
@@ -305,7 +305,7 @@
     /* ===== CONTACT INFO (Phone & Email) ===== */
     /* start with Home visible */
     /* ===== CONTACT INFO – SNUG FIT ===== */
-    
+
     .contact-info {
         display: flex;
         flex-wrap: wrap;
@@ -321,11 +321,11 @@
         border: 1px solid rgba(255, 255, 255, 0.06);
         width: fit-content;
         /* ✅ box only as wide as content */
-        margin-left: -10;
+        margin-left: 0;
         margin-right: auto;
         /* center the box */
     }
-    
+
     .contact-info a {
         display: inline-flex;
         align-items: center;
@@ -338,24 +338,24 @@
         white-space: nowrap;
         /* prevents breaking into two lines */
     }
-    
+
     .contact-info a i {
         font-size: 1.6rem;
         color: #0ef;
         transition: 0.3s ease;
     }
-    
+
     .contact-info a:hover {
         color: #ffffff;
         transform: translateY(-2px);
     }
-    
+
     .contact-info a:hover i {
         color: #ffffff;
         text-shadow: 0 0 15px rgba(0, 238, 255, 0.6);
     }
     /* ===== MOBILE – full width ===== */
-    
+
     @media screen and (max-width: 600px) {
         .contact-info {
             width: 100%;
@@ -373,7 +373,7 @@
             font-size: 1.4rem;
         }
     }
-    
+
     @media screen and (max-width: 400px) {
         .contact-info {
             flex-direction: column;
@@ -393,7 +393,7 @@
             justify-content: center;
         }
     }
-    
+
     .img-box {
         position: relative;
         width: 32vw;
@@ -408,11 +408,11 @@
         overflow: hidden;
         transition: .3s;
     }
-    
+
     .img-box.home-img:hover {
         box-shadow: 0 0 8rem var(--main-color);
     }
-    
+
     .img-box img {
         position: absolute;
         /* top: 50%; */
@@ -422,7 +422,7 @@
         object-fit: cover;
         /* transform: translate(-50%, -50%); height: auto; */
     }
-    
+
     .img-box.about-img img {
         position: absolute;
         top: 50%;
@@ -435,16 +435,16 @@
         z-index: 1;
         /* z-index: -1; */
     }
-    
+
     .about-info {
         transform: translateY(-3cm);
     }
-    
+
     .title {
         font-size: 8rem;
         text-align: center;
     }
-    
+
     .about-info title {
         text-align: left;
     }
@@ -453,7 +453,7 @@
                     font-size: 3.5rem;
                     color: var(--main-color);
                 } */
-    
+
     .about-info h3 {
         padding-top: 1cm;
         font-size: 3.5rem;
@@ -461,22 +461,22 @@
         margin-bottom: -0.8cm;
         /* reduces space below the heading */
     }
-    
+
     about-info .desc {
         font-size: 2rem;
     }
-    
+
     .about-info.btn {
         padding: 1.8rem 4rem;
         margin-top: 10cm;
     }
-    
+
     .resume,
     .portfolio {
         padding-top: 3rem;
         padding-bottom: 28rem;
     }
-    
+
     .tab-box {
         display: flex;
         width: 100%;
@@ -484,7 +484,7 @@
         margin-top: 1rem;
         margin-bottom: 2rem;
     }
-    
+
     .tab-list {
         display: flex;
         justify-content: space-between;
@@ -495,32 +495,32 @@
         color: var(--tab-list-color);
         transition: .5s;
     }
-    
+
     .tab-list.resume-list.active,
     .tab-list.portfolio-list.active {
         border-color: var(--main-color);
         color: var(--main-color);
     }
-    
+
     .resume-list:nth-child(2) {
         justify-content: center;
     }
-    
+
     .resume-list:nth-child(3) {
         justify-content: flex-end;
     }
-    
+
     .tab-list h3 {
         font-size: 2.5rem;
     }
-    
+
     .tab-wrapper {
         position: relative;
         width: 100%;
         height: 100%;
         margin-top: 2rem;
     }
-    
+
     .tab-grid {
         position: absolute;
         width: 100%;
@@ -535,7 +535,7 @@
         opacity: 0;
         transform: scale(.8);
     }
-    
+
     .tab-grid.resume-box.active,
     .tab-grid.portfolio-box.active {
         visibility: visible;
@@ -543,19 +543,19 @@
         transform: scale(1);
         transition: .5s;
     }
-    
+
     .tab-grid.portfolio-box.active {
         visibility: visible;
         opacity: 1;
         transform: scale(1);
     }
-    
+
     .tab-grid.portfolio-box.active {
         visibility: visible;
         opacity: 1;
         transform: scale(1);
     }
-    
+
     .tab-item {
         display: flex;
         flex-direction: column;
@@ -565,11 +565,11 @@
         padding: 2rem;
         padding-top: -10rem;
     }
-    
+
     .tab-item h4 {
         font-size: 3.0rem;
     }
-    
+
     .resume-item h4:nth-child(1),
     .resume-item h4:nth-child(3) {
         font-size: 2rem;
@@ -577,13 +577,13 @@
         font-weight: 400;
         margin-bottom: 0.4rem;
     }
-    
+
     .resume-item h4:nth-child(3) {
         position: relative;
         color: var(--white-color);
         margin-left: 2rem;
     }
-    
+
     .resume-item h4:nth-child(3)::before {
         content: '';
         position: absolute;
@@ -595,13 +595,13 @@
         background: var(--main-color);
         border-radius: 50%;
     }
-    
+
     .tab-item p {
         margin-top: 1.5rem;
         font-size: 1.8rem;
     }
     /* skill section of the this webpage */
-    
+
     .resume-box.skills {
         grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
     }
@@ -615,7 +615,7 @@
                                 min-height: 17rem;
                                 text-align: center;
                             } */
-    
+
     .resume-box.experience .resume-item {
         min-height: 32rem;
         display: flex;
@@ -623,67 +623,67 @@
         justify-content: center;
         height: 100%;
     }
-    
+
     .resume-box.experience {
         grid-auto-rows: 1fr;
     }
-    
+
     .resume-box .resume-item i {
         font-size: 8rem;
         transition: .3s;
     }
-    
+
     .resume-box.skills .resume-item:hover i {
         color: var(--main-color);
     }
-    
-    .reusme-box.skills .resume-item p {
+
+    .resume-box.skills .resume-item p {
         margin-top: 0;
     }
-    
+
     .resume-box.skills {
         grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
     }
-    
+
     .resume-box.skills .resume-item {
         align-items: center;
     }
-    
+
     .resume-box .resume-item i {
         font-size: 8rem;
         transition: .3s;
     }
-    
+
     .resume-box.skills .resume-item:hover i {
         color: var(--main-color);
     }
-    
+
     .resume-box.skills .resume-item p {
         margin-top: 0;
         font-size: 1.4rem;
     }
     /* contect section */
     /* Portfolio Tabs */
-    
+
     .portfolio-list:nth-child(2) {
         justify-content: flex-end;
     }
-    
+
     .tab-list.portfolio-list.active {
         border-bottom: .3rem solid var(--main-color);
         color: var(--main-color);
     }
-    
+
     .tab-grid.portfolio-box.active {
         visibility: visible;
         opacity: 1;
         transform: scale(1);
     }
-    
+
     .tab-grid .portfolio-box .service {
         grid-template-columns: repeat(3, minmax(40rem, 1fr));
     }
-    
+
     .portfolio-item .work-info {
         position: absolute;
         bottom: 0;
@@ -697,17 +697,17 @@
         opacity: 0;
         transition: .3s;
     }
-    
+
     .portfolio-item:hover .work-info {
         visibility: visible;
         opacity: 1;
     }
-    
+
     .portfolio-item .work-info h4 {
         line-height: 1;
     }
     /* Technologies Used */
-    
+
     .portfolio-item .work-info .tech-used,
     .portfolio-item .work-info .tech-uses {
         color: var(--main-color);
@@ -716,7 +716,7 @@
         margin-bottom: 1rem;
     }
     /* Portfolio Icons */
-    
+
     .portfolio-item .portfolio-icon a,
     .portfolio-item .work-icon a {
         position: relative;
@@ -729,43 +729,43 @@
         transition: .3s;
         margin-right: 1rem;
     }
-    
+
     .portfolio-item .portfolio-icon a:hover,
     .portfolio-item .work-icon a:hover {
         background: var(--main-color);
         color: var(--bg-color);
     }
-    
+
     .portfolio-item .work-icon a:nth-child(1) i,
     .portfolio-item .portfolio-icon a:nth-child(1) i {
         transform: rotate(135deg);
     }
     /* show only active portfolio tab */
-    
+
     .tab-grid.portfolio-box {
         visibility: hidden;
         opacity: 0;
         transform: scale(.8);
     }
-    
+
     .tab-grid.portfolio-box.active {
         visibility: visible;
         opacity: 1;
         transform: scale(1);
     }
-    
+
     .portfolio-box.service {
         grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
     }
     /* ===== PORTFOLIO WORK FINAL FIX ===== */
-    
+
     .portfolio .tab-wrapper {
         position: relative;
         width: 100%;
         height: 65rem;
         margin-top: 2rem;
     }
-    
+
     .portfolio .tab-grid.portfolio-box.work {
         position: absolute;
         inset: 0;
@@ -776,13 +776,13 @@
         overflow-y: auto;
         padding-right: .5rem;
     }
-    
+
     .portfolio .tab-grid.portfolio-box.work.active {
         visibility: visible;
         opacity: 1;
         transform: scale(1);
     }
-    
+
     .portfolio .portfolio-box.work .portfolio-item {
         position: relative;
         height: 30rem;
@@ -792,19 +792,19 @@
         background: var(--third-bg-color);
         padding: 0;
     }
-    
+
     .portfolio .portfolio-box.work .work-img {
         width: 100%;
         height: 100%;
     }
-    
+
     .portfolio .portfolio-box.work .work-img img {
         width: 100%;
         height: 100%;
         object-fit: cover;
         display: block;
     }
-    
+
     .portfolio .portfolio-box.work .work-info {
         position: absolute;
         inset: 0;
@@ -817,7 +817,7 @@
         visibility: hidden;
         transition: .3s;
     }
-    
+
     .portfolio .portfolio-box.work .portfolio-item:hover .work-info {
         opacity: 1;
         visibility: visible;
@@ -826,47 +826,47 @@
 
     } */
     /* here we are apply some optonal */
-    
+
     .portfolio-item .work-icon a:nth-child(1) i {
         transform: rotate(135deg);
     }
-    
+
     .portfolio-item .service-icon {
         display: flex;
         justify-content: space-between;
         align-items: center;
         margin-bottom: .5rem;
     }
-    
+
     .portfolio-item .service-icon .icon {
         font-size: 5rem;
         margin-left: -.3rem;
         transition: .3s;
     }
-    
+
     .portfolio-item:hover .service-icon .icon {
         color: var(--main-color);
     }
-    
+
     .portfolio-item .service-icon a {
         background: var(--main-color);
     }
-    
+
     .portfolio-item .service-icon a i {
         transform: rotate(-135deg);
     }
-    
+
     .contact {
         padding-top: 2rem;
         padding-bottom: 18rem;
     }
-    
+
     .contact-wrapper {
         display: flex;
         justify-content: center;
         height: 100%;
     }
-    
+
     .contact-form {
         display: flex;
         flex-direction: column;
@@ -874,19 +874,19 @@
         align-items: center;
         width: 70rem;
     }
-    
+
     .contact-form h3 {
         font-size: 3rem;
         color: var(--main-color);
         margin-bottom: 1rem;
     }
-    
+
     .contact-form .field-box {
         display: flex;
         flex-wrap: wrap;
         gap: 2rem;
     }
-    
+
     .contact-form .field-box input,
     .contact-form .field-box textarea {
         flex: 1 1 30rem;
@@ -896,16 +896,16 @@
         font-size: 1.6rem;
         color: var(--white-color);
     }
-    
+
     .contact-form .field-box textarea {
         height: 20rem;
         resize: none;
     }
-    
+
     .contact-form .contact-btn {
         margin-top: 2rem;
     }
-    
+
     .contact-form .contact-btn .btn {
         cursor: pointer;
     }
@@ -915,7 +915,10 @@
    RESPONSIVE MEDIA QUERIES
    ======================================== */
     /* 🖥️ Laptops & Small Desktops (1200px) */
-    
+    /* ============================================= */
+    /* 💻 LAPTOP / DESKTOP (1200px) */
+    /* ============================================= */
+
     @media screen and (max-width: 1200px) {
         html {
             font-size: 55%;
@@ -933,8 +936,10 @@
             max-height: 32rem;
         }
     }
-    /* 💻 Tablets (992px) */
-    
+    /* ============================================= */
+    /* 💻 TABLETS (992px) */
+    /* ============================================= */
+
     @media screen and (max-width: 992px) {
         html {
             font-size: 58%;
@@ -967,8 +972,10 @@
             grid-template-columns: repeat(3, 1fr);
         }
     }
-    /* 📱 Mobile Landscape (768px) */
-    
+    /* ============================================= */
+    /* 📱 MOBILE LANDSCAPE (768px) */
+    /* ============================================= */
+
     @media screen and (max-width: 768px) {
         html {
             font-size: 52%;
@@ -983,13 +990,10 @@
         .nav-list li {
             font-size: 2.6rem;
         }
-        /* ========================================
-       HOME SECTION – Image Top, Text Below
-       ======================================== */
+        /* ===== HOME SECTION – Image Top, Text Below ===== */
         .home {
             display: flex !important;
             flex-direction: column-reverse !important;
-            /* image upar */
             align-items: center !important;
             justify-content: center !important;
             text-align: center !important;
@@ -1055,20 +1059,16 @@
             height: 100% !important;
             object-fit: cover !important;
         }
-        /* ========================================
-       ABOUT SECTION – Image Top, Text Below
-       ======================================== */
+        /* ===== ABOUT SECTION – Image Top, Text Below ===== */
         .about {
             display: flex !important;
             flex-direction: column !important;
-            /* image upar, text neeche */
             align-items: center !important;
             justify-content: flex-start !important;
             text-align: center !important;
             gap: 2rem !important;
             padding: 2rem 3% 12rem !important;
             min-height: 100vh;
-            /* 🔥 SCROLL ENABLED – agar content zyada ho to scroll ho */
             overflow-y: auto !important;
             max-height: 100vh;
         }
@@ -1077,7 +1077,6 @@
             display: flex !important;
             justify-content: center !important;
             flex-shrink: 0 !important;
-            /* image chhoti nahi hogi */
         }
         .about .img-box {
             width: 22rem !important;
@@ -1112,9 +1111,7 @@
             font-size: 1.6rem !important;
             line-height: 1.7 !important;
             text-align: left !important;
-            /* padhne me aasan */
-            margin: 3 rem auto !important;
-            /* 🔥 DESCRIPTION KE ANDAR SCROLL – agar text lamba ho */
+            margin: 1.5rem auto !important;
             max-height: 35rem !important;
             overflow-y: scroll !important;
             padding-right: 0.5rem !important;
@@ -1125,7 +1122,7 @@
             padding: 1rem 2.5rem !important;
             font-size: 1.4rem !important;
         }
-        /* ===== CUSTOM SCROLLBAR (About description ke andar) ===== */
+        /* ===== CUSTOM SCROLLBAR ===== */
         .about-info .desc::-webkit-scrollbar {
             width: 0.4rem !important;
         }
@@ -1137,241 +1134,258 @@
             background: var(--main-color) !important;
             border-radius: 0.5rem !important;
         }
-        /* ===== TITLES (Common) ===== */
+        /* ===== RESUME, PORTFOLIO, CONTACT ===== */
         .title {
-            padding-top: 3rem;
+            font-size: 4.5rem !important;
+            padding-top: 3rem !important;
+        }
+        .resume {
+            padding-top: 2rem !important;
+            padding-bottom: 20rem !important;
+        }
+        .portfolio {
+            padding-top: 2rem !important;
+            padding-bottom: 20rem !important;
+        }
+        .contact {
+            padding-top: 1rem !important;
+            padding-bottom: 16rem !important;
+        }
+        /* Tabs */
+        .tab-box {
+            height: 4.5rem;
+            margin-bottom: 2rem;
+        }
+        .tab-list h3 {
+            font-size: 2rem;
+        }
+        .tab-grid {
+            grid-template-columns: 1fr 1fr;
+            gap: 1.8rem;
+        }
+        .tab-item {
+            padding: 2rem 1.8rem;
+            min-height: 22rem;
+        }
+        .tab-item h4 {
+            font-size: 2.4rem;
+        }
+        .tab-item p {
+            font-size: 1.6rem;
+        }
+        /* Experience Cards */
+        .resume-box.experience .resume-item {
+            min-height: 26rem;
+            padding: 2rem 1.8rem;
+        }
+        .resume-box.experience .exp-role {
+            font-size: 2.2rem;
+        }
+        .resume-box.experience .exp-desc {
+            font-size: 1.5rem;
+        }
+        /* Skills */
+        .resume-box.skills {
+            grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+            gap: 1.5rem;
+        }
+        .resume-box.skills .resume-item {
+            min-height: 12rem;
+            padding: 1.5rem;
+        }
+        .resume-box.skills .resume-item i {
+            font-size: 4.5rem;
+        }
+        .resume-box.skills .resume-item p {
+            font-size: 1.3rem;
+        }
+        /* Portfolio */
+        .portfolio .tab-grid.portfolio-box.work {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+        }
+        .portfolio .portfolio-box.work .portfolio-item {
+            height: 24rem;
+        }
+        .portfolio-box.service {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+        }
+        .portfolio-box.service .portfolio-item {
+            min-height: 20rem;
+            padding: 2rem 1.5rem;
+        }
+        .portfolio-item .service-icon .icon {
+            font-size: 4rem;
+        }
+        /* ===== CONTACT FORM ===== */
+        .contact-wrapper {
+            padding: 0 1rem;
+        }
+        .contact-form {
+            width: 100%;
+            max-width: 50rem;
+            margin: 0 auto;
+        }
+        .contact-form h3 {
+            font-size: 2.4rem;
+        }
+        .contact-form .field-box {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+        .contact-form .field-box input,
+        .contact-form .field-box textarea {
+            flex: 1 1 100%;
+            padding: 1.6rem;
+            font-size: 1.4rem;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        .contact-form .field-box textarea {
+            height: 15rem;
+        }
+        .contact-form .field-box .field-item {
+            flex: 1 1 100%;
+        }
+        .contact-btn .btn {
+            padding: 1.2rem 4rem;
+            font-size: 1.6rem;
+            margin-top: 1rem;
+        }
+    }
+    /* ============================================= */
+    /* 📱 SMALL MOBILE (600px) */
+    /* ============================================= */
+
+    @media screen and (max-width: 600px) {
+        html {
+            font-size: 50%;
+        }
+        .section {
+            padding: 0 3%;
+        }
+        .nav {
+            width: 96%;
+            padding: 1.2rem 0;
+            border-radius: 3rem;
+        }
+        .nav-list li {
+            font-size: 2.2rem;
+            padding: 0.2rem 0.6rem;
+        }
+        .tooltip {
+            font-size: 1.2rem;
+            top: -3.6rem;
+            padding: 0.2rem 0.8rem;
+        }
+        .home-info h1 {
+            font-size: 4.2rem;
+        }
+        .home-info h3 {
+            font-size: 2.4rem;
+        }
+        .desc {
+            font-size: 1.6rem;
+            line-height: 1.6;
+        }
+        .img-box {
+            width: 24rem;
+            height: 24rem;
+            max-width: 24rem;
+            max-height: 24rem;
         }
         .title {
-            /* Resume, Portfolio, Contact */
-            .resume,
-            .portfolio {
-                padding-top: 2rem;
-                padding-bottom: 20rem;
-            }
-            .contact {
-                margin-top: -60rem;
-                padding-top: 1rem;
-            }
-            .resume .title,
-            .portfolio .title,
-            .contact .title {
-                font-size: 4.5rem;
-            }
-            /* Tabs */
-            .tab-box {
-                height: 4.5rem;
-                margin-bottom: 2rem;
-            }
-            .tab-list h3 {
-                font-size: 2rem;
-            }
-            .tab-grid {
-                grid-template-columns: 1fr 1fr;
-                gap: 1.8rem;
-            }
-            .tab-item {
-                padding: 2rem 1.8rem;
-                min-height: 22rem;
-            }
-            .tab-item h4 {
-                font-size: 2.4rem;
-            }
-            .tab-item p {
-                font-size: 1.6rem;
-            }
-            /* Experience Cards */
-            .resume-box.experience .resume-item {
-                min-height: 26rem;
-                padding: 2rem 1.8rem;
-            }
-            .resume-box.experience .exp-role {
-                font-size: 2.2rem;
-            }
-            .resume-box.experience .exp-desc {
-                font-size: 1.5rem;
-            }
-            /* Skills */
-            .resume-box.skills {
-                grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
-            }
-            .resume-box.skills .resume-item {
-                min-height: 12rem;
-                padding: 1.5rem;
-            }
-            .resume-box.skills .resume-item i {
-                font-size: 4.5rem;
-            }
-            .resume-box.skills .resume-item p {
-                font-size: 1.3rem;
-            }
-            /* Portfolio */
-            .portfolio .tab-grid.portfolio-box.work {
-                grid-template-columns: repeat(2, 1fr);
-                gap: 1.5rem;
-            }
-            .portfolio .portfolio-box.work .portfolio-item {
-                height: 24rem;
-            }
-            .portfolio-box.service {
-                grid-template-columns: repeat(2, 1fr);
-            }
-            .portfolio-box.service .portfolio-item {
-                min-height: 20rem;
-                padding: 2rem 1.5rem;
-            }
-            .portfolio-item .service-icon .icon {
-                font-size: 4rem;
-            }
-            /* Contact */
-            .contact-wrapper {
-                padding: 0 1rem;
-            }
-            .contact-form {
-                width: 100%;
-                max-width: 50rem;
-            }
-            .contact-form h3 {
-                font-size: 2.4rem;
-            }
-            .contact-form .field-box input,
-            .contact-form .field-box textarea {
-                flex: 1 1 100%;
-                padding: 1.6rem;
-                font-size: 1.4rem;
-            }
-            .contact-form .field-box textarea {
-                height: 15rem;
-            }
+            font-size: 4rem;
         }
-        /* 📱 Small Mobile (600px) */
-        @media screen and (max-width: 600px) {
-            html {
-                font-size: 50%;
-            }
-            .section {
-                padding: 0 3%;
-            }
-            .nav {
-                width: 96%;
-                padding: 1.2rem 0;
-                border-radius: 3rem;
-            }
-            .nav-list li {
-                font-size: 2.2rem;
-                padding: 0.2rem 0.6rem;
-            }
-            .tooltip {
-                font-size: 1.2rem;
-                top: -3.6rem;
-                padding: 0.2rem 0.8rem;
-            }
-            .home-info h1 {
-                font-size: 4.2rem;
-            }
-            .home-info h3 {
-                font-size: 2.4rem;
-            }
-            .desc {
-                font-size: 1.6rem;
-                line-height: 1.6;
-            }
-            .img-box {
-                width: 24rem;
-                height: 24rem;
-                max-width: 24rem;
-                max-height: 24rem;
-            }
-            .title {
-                font-size: 4rem;
-            }
-            .btn {
-                padding: 1rem 2.5rem;
-                font-size: 1.4rem;
-            }
-            .sci a {
-                padding: 0.6rem;
-                font-size: 1.6rem;
-            }
-            .tab-list h3 {
-                font-size: 1.6rem;
-            }
-            .tab-grid {
-                grid-template-columns: 1fr;
-                gap: 1.5rem;
-            }
-            .tab-item {
-                min-height: 20rem;
-                padding: 1.8rem 1.5rem;
-            }
-            .tab-item h4 {
-                font-size: 2rem;
-            }
-            .tab-item p {
-                font-size: 1.4rem;
-            }
-            .resume-box.experience .resume-item {
-                min-height: 22rem;
-                padding: 1.8rem 1.5rem;
-            }
-            .resume-box.experience .exp-year {
-                font-size: 1.6rem;
-            }
-            .resume-box.experience .exp-role {
-                font-size: 2rem;
-            }
-            .resume-box.experience .exp-project {
-                font-size: 1.4rem;
-            }
-            .resume-box.experience .exp-desc {
-                font-size: 1.4rem;
-            }
-            .resume-box.skills {
-                grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
-                gap: 1.2rem;
-            }
-            .resume-box.skills .resume-item {
-                min-height: 10rem;
-                padding: 1.2rem;
-            }
-            .resume-box.skills .resume-item i {
-                font-size: 3.8rem;
-            }
-            .resume-box.skills .resume-item p {
-                font-size: 1.2rem;
-            }
-            .portfolio .tab-grid.portfolio-box.work {
-                grid-template-columns: 1fr;
-                gap: 1.5rem;
-            }
-            .portfolio .portfolio-box.work .portfolio-item {
-                height: 22rem;
-            }
-            .portfolio-box.service {
-                grid-template-columns: 1fr;
-            }
-            .portfolio-box.service .portfolio-item {
-                min-height: 18rem;
-                padding: 1.8rem 1.5rem;
-            }
-            .portfolio-item .service-icon .icon {
-                font-size: 3.5rem;
-            }
-            .contact {
-                padding-bottom: 16rem;
-                padding-top: 1rem;
-                /* ✅ fixed: added unit */
-            }
-            .contact-form .field-box input,
-            .contact-form .field-box textarea {
-                padding: 1.4rem;
-                font-size: 1.4rem;
-            }
-            .contact-form .field-box textarea {
-                height: 12rem;
-            }
-            .contact-btn .btn {
-                padding: 1rem 3rem;
-                font-size: 1.4rem;
-            }
+        .btn {
+            padding: 1rem 2.5rem;
+            font-size: 1.4rem;
+        }
+        .sci a {
+            padding: 0.6rem;
+            font-size: 1.6rem;
+        }
+        .tab-list h3 {
+            font-size: 1.6rem;
+        }
+        .tab-grid {
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+        .tab-item {
+            min-height: 20rem;
+            padding: 1.8rem 1.5rem;
+        }
+        .tab-item h4 {
+            font-size: 2rem;
+        }
+        .tab-item p {
+            font-size: 1.4rem;
+        }
+        .resume-box.experience .resume-item {
+            min-height: 22rem;
+            padding: 1.8rem 1.5rem;
+        }
+        .resume-box.experience .exp-year {
+            font-size: 1.6rem;
+        }
+        .resume-box.experience .exp-role {
+            font-size: 2rem;
+        }
+        .resume-box.experience .exp-project {
+            font-size: 1.4rem;
+        }
+        .resume-box.experience .exp-desc {
+            font-size: 1.4rem;
+        }
+        .resume-box.skills {
+            grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+            gap: 1.2rem;
+        }
+        .resume-box.skills .resume-item {
+            min-height: 10rem;
+            padding: 1.2rem;
+        }
+        .resume-box.skills .resume-item i {
+            font-size: 3.8rem;
+        }
+        .resume-box.skills .resume-item p {
+            font-size: 1.2rem;
+        }
+        .portfolio .tab-grid.portfolio-box.work {
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+        .portfolio .portfolio-box.work .portfolio-item {
+            height: 22rem;
+        }
+        .portfolio-box.service {
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+        .portfolio-box.service .portfolio-item {
+            min-height: 18rem;
+            padding: 1.8rem 1.5rem;
+        }
+        .portfolio-item .service-icon .icon {
+            font-size: 3.5rem;
+        }
+        .contact {
+            padding-bottom: 16rem;
+            padding-top: 1rem;
+        }
+        .contact-form .field-box input,
+        .contact-form .field-box textarea {
+            padding: 1.4rem;
+            font-size: 1.4rem;
+        }
+        .contact-form .field-box textarea {
+            height: 12rem;
+        }
+        .contact-btn .btn {
+            padding: 1rem 3rem;
+            font-size: 1.4rem;
         }
     }
