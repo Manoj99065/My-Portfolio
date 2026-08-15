@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Manoj Kumar</title>
+
+    <!-- Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Font Awesome (for LeetCode) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        /* ===== RESET ===== */
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        body {
+            background: #0b1120;
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            padding: 4rem 2rem;
+            min-height: 100vh;
+        }
+        /* ===== CONTAINER ===== */
+        
+        .container {
+            max-width: 1100px;
+            width: 100%;
+            background: #171f2b;
+            border-radius: 2rem;
+            padding: 3rem 3.5rem;
+            box-shadow: 0 2rem 6rem rgba(0, 0, 0, 0.7);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        /* ================= BACK BUTTON ================= */
+        
+        .back-btn {
+            position: fixed;
+            top: 20px;
+            right: 25px;
+            width: 80px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            background: #00abf0;
+            color: #fff;
+            border: none;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            z-index: 9999;
+            box-shadow: 0 0 15px rgba(0, 171, 240, 0.5);
+            transition: 0.3s ease;
+        }
+        
+        .back-btn i {
+            font-size: 17px;
+        }
+        
+        .back-btn:hover {
+            background: #fff;
+            color: #00abf0;
+            box-shadow: 0 0 25px rgba(0, 171, 240, 0.8);
+            transform: translateY(-2px);
+        }
+        /* Mobile */
+        
+        @media (max-width: 600px) {
+            .back-btn {
+                top: 12px;
+                right: 12px;
+                width: 65px;
+                height: 30px;
+                font-size: 11px;
+            }
+            .back-btn i {
+                font-size: 15px;
+            }
+        }
+        /* ===== HEADER ===== */
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            border-bottom: 2px solid rgba(0, 238, 255, 0.2);
+            padding-bottom: 2rem;
+            margin-bottom: 2.5rem;
+        }
+        
+        .header-left h1 {
+            font-size: 3.8rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #0ef, #3b8cbf);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -0.5px;
+        }
+        
+        .header-left .tagline {
+            font-size: 1.6rem;
+            color: #9aaec9;
+            font-weight: 400;
+            margin-top: 0.2rem;
+        }
+        
+        .header-right {
+            display: flex;
+            gap: 1.2rem;
+            flex-wrap: wrap;
+        }
+        
+        .header-right a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 4.4rem;
+            height: 4.4rem;
+            border-radius: 50%;
+            border: 2px solid #0ef;
+            color: #0ef;
+            font-size: 2.2rem;
+            transition: 0.3s;
+            background: rgba(0, 238, 255, 0.05);
+        }
+        
+        .header-right a:hover {
+            background: #0ef;
+            color: #0b1120;
+            transform: translateY(-4px);
+            box-shadow: 0 0 2rem rgba(0, 238, 255, 0.3);
+        }
+        /* ===== SECTION TITLE ===== */
+        
+        .section-title {
+            font-size: 2.6rem;
+            font-weight: 600;
+            margin: 2.8rem 0 1.4rem 0;
+            color: #0ef;
+            letter-spacing: 0.5px;
+            border-left: 5px solid #0ef;
+            padding-left: 1.2rem;
+        }
+        
+        .section-title:first-of-type {
+            margin-top: 0;
+        }
+        /* ===== ABOUT TEXT ===== */
+        
+        .about-text {
+            font-size: 1.6rem;
+            line-height: 1.9;
+            color: #cbd5e1;
+            margin-bottom: 0.8rem;
+        }
+        /* ===== GRID LAYOUT ===== */
+        
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2.2rem;
+            margin-top: 0.8rem;
+        }
+        /* ===== CARDS ===== */
+        
+        .card {
+            background: #1f2a3a;
+            border-radius: 1.4rem;
+            padding: 2rem 2.2rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: 0.3s;
+        }
+        
+        .card:hover {
+            border-color: rgba(0, 238, 255, 0.3);
+            transform: translateY(-4px);
+            box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.3);
+        }
+        
+        .card h3 {
+            font-size: 1.8rem;
+            color: #0ef;
+            margin-bottom: 0.6rem;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+        
+        .card h3 i {
+            font-size: 2.2rem;
+        }
+        
+        .card p,
+        .card li {
+            font-size: 1.5rem;
+            color: #cbd5e1;
+            line-height: 1.7;
+        }
+        
+        .card ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .card ul li {
+            padding: 0.3rem 0;
+            padding-left: 1.8rem;
+            position: relative;
+        }
+        
+        .card ul li::before {
+            content: '▹';
+            color: #0ef;
+            position: absolute;
+            left: 0;
+            font-size: 1.6rem;
+        }
+        /* ===== SKILL TAGS ===== */
+        
+        .skills-wrap {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem 1.2rem;
+            margin-top: 0.5rem;
+        }
+        
+        .skill-tag {
+            background: #2a3649;
+            padding: 0.5rem 1.4rem;
+            border-radius: 5rem;
+            font-size: 1.3rem;
+            color: #cbd5e1;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            transition: 0.3s;
+        }
+        
+        .skill-tag:hover {
+            border-color: #0ef;
+            color: #fff;
+            background: #0ef1;
+        }
+        /* ===== PERSONAL INTERESTS ===== */
+        
+        .interests-wrap {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.2rem 2rem;
+            margin-top: 0.5rem;
+        }
+        
+        .interest-item {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-size: 1.5rem;
+            color: #cbd5e1;
+        }
+        
+        .interest-item i {
+            color: #0ef;
+            font-size: 2rem;
+        }
+        /* ===== BUTTON ===== */
+        
+        .btn {
+            display: inline-block;
+            padding: 1.2rem 3.2rem;
+            background: #0ef;
+            color: #0b1120;
+            font-weight: 600;
+            font-size: 1.6rem;
+            border-radius: 5rem;
+            text-decoration: none;
+            transition: 0.3s;
+            box-shadow: 0 0 2rem rgba(0, 238, 255, 0.2);
+            margin-top: 0.8rem;
+        }
+        
+        .btn:hover {
+            box-shadow: 0 0 4rem rgba(0, 238, 255, 0.4);
+            transform: translateY(-2px);
+        }
+        /* ===== RESPONSIVE ===== */
+        
+        @media screen and (max-width: 768px) {
+            .container {
+                padding: 2rem 1.5rem;
+            }
+            .header {
+                flex-direction: column;
+                align-items: start;
+            }
+            .header-left h1 {
+                font-size: 3rem;
+            }
+            .grid-2 {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            .section-title {
+                font-size: 2.2rem;
+            }
+            .about-text {
+                font-size: 1.4rem;
+            }
+            .card {
+                padding: 1.6rem;
+            }
+            .header-right a {
+                width: 3.8rem;
+                height: 3.8rem;
+                font-size: 1.8rem;
+            }
+        }
+        
+        @media screen and (max-width: 480px) {
+            .container {
+                padding: 1.5rem 1rem;
+            }
+            .header-left h1 {
+                font-size: 2.4rem;
+            }
+            .btn {
+                padding: 1rem 2rem;
+                font-size: 1.3rem;
+            }
+            .skills-wrap {
+                gap: 0.6rem;
+            }
+            .skill-tag {
+                font-size: 1.1rem;
+                padding: 0.4rem 1rem;
+            }
+        }
+    </style>
+
+    <script>
+        function goBack() {
+            if (window.history.length > 1) {
+                window.history.back();
+            } else {
+                window.location.href = "index.html";
+            }
+        }
+    </script>
+</head>
+
+<body>
+
+    <div class="container">
+        <button class="back-btn" onclick="goBack()">
+      <i class='bx bx-arrow-back'></i>
+      <span>Back</span>
+  </button>
+
+
+
+        <!-- ===== HEADER ===== -->
+        <div class="header">
+            <div class="header-left">
+                <h1>Manoj Kumar</h1>
+                <div class="tagline">B.Tech CSE · MERN Stack Developer · Problem Solver</div>
+            </div>
+            <div class="header-right">
+                <a href="https://github.com/Manoj99065" target="_blank"><i class='bx bxl-github'></i></a>
+                <a href="https://www.linkedin.com/in/manoj-kumar-86a7a4320" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://leetcode.com/u/Manoj_Rana_123/" target="_blank"><i class='bx bx-code-alt'></i></a>
+                <a href="#"><i class='bx bxl-youtube'></i></a>
+            </div>
+        </div>
+
+        <!-- ===== ABOUT ===== -->
+        <div class="section-title">About Me</div>
+        <p class="about-text">
+            I'm <strong>Manoj Kumar</strong> – a passionate Computer Science Engineering student and dedicated Full Stack Developer. I love building secure, full‑stack web applications and solving complex problems. With <strong>300+ DSA problems</strong>            solved across LeetCode and GeeksforGeeks, I bring strong analytical skills to every project. I believe in writing clean, modular code that makes a real difference.
+        </p>
+
+        <!-- ===== EDUCATION ===== -->
+        <div class="section-title">Education</div>
+        <div class="grid-2">
+
+            <div class="card">
+                <h3><i class='bx bxs-school'></i> 10th (HBSE)</h3>
+                <p><strong>2019</strong> · GSSS Koti (134205)</p>
+                <p>Block Morni Hills, Panchkula, Haryana</p>
+                <p style="color:#0ef; font-weight:500;">Marks: 76%</p>
+            </div>
+
+            <div class="card">
+                <h3><i class='bx bxs-school'></i> 12th (HBSE)</h3>
+                <p><strong>2021</strong> · GSSS Koti (134205)</p>
+                <p>Block Morni Hills, Panchkula, Haryana</p>
+                <p style="color:#0ef; font-weight:500;">Marks: 90%</p>
+            </div>
+
+            <div class="card">
+                <h3><i class='bx bxs-graduation'></i> Diploma (CE)</h3>
+                <p><strong>2021 – 2024</strong> · HSBTE Govt. Polytechnic</p>
+                <p>Morni Hills, Panchkula, Haryana</p>
+                <p style="color:#0ef; font-weight:500;">Percentage: 87%</p>
+            </div>
+
+            <div class="card">
+                <h3><i class='bx bxs-graduation'></i> B.Tech (Lateral Entry)</h3>
+                <p><strong>2024 – 2027</strong> · Guru Jambheshwar University</p>
+                <p>Hisar, Haryana · Computer Science & Engineering</p>
+                <p style="color:#0ef; font-weight:500;">CGPA: 7.31</p>
+            </div>
+
+        </div>
+
+        <!-- ===== SKILLS ===== -->
+        <div class="section-title">Technical Skills</div>
+        <div class="card" style="background:#1f2a3a;">
+            <div class="skills-wrap">
+                <span class="skill-tag">C++</span>
+                <span class="skill-tag">C</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Java</span>
+                <span class="skill-tag">React.js</span>
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">Node.js</span>
+                <span class="skill-tag">Express.js</span>
+                <span class="skill-tag">MongoDB</span>
+                <span class="skill-tag">MySQL</span>
+                <span class="skill-tag">Git</span>
+                <span class="skill-tag">GitHub</span>
+                <span class="skill-tag">VS Code</span>
+                <span class="skill-tag">Tailwind CSS</span>
+                <span class="skill-tag">Data Structures</span>
+                <span class="skill-tag">Algorithms</span>
+            </div>
+        </div>
+
+        <!-- ===== PROJECTS ===== -->
+        <div class="section-title">Projects</div>
+        <div class="grid-2">
+
+            <div class="card">
+                <h3><i class='bx bx-building-house'></i> Real Estate Marketplace</h3>
+                <p>Full‑stack MERN platform with JWT authentication, Google OAuth, Cloudinary image uploads, and advanced search filters. Deployed on Render.</p>
+                <p style="color:#0ef; font-size:1.3rem; margin-top:0.4rem;">React · Node.js · MongoDB · Tailwind</p>
+            </div>
+
+            <div class="card">
+                <h3><i class='bx bx-voice'></i> Jarvis Voice Assistant</h3>
+                <p>AI‑powered desktop voice assistant using Python (SpeechRecognition, pyttsx3). Supports web browsing, system control, weather updates, and real‑time info retrieval.</p>
+                <p style="color:#0ef; font-size:1.3rem; margin-top:0.4rem;">Python · AI · Automation</p>
+            </div>
+
+        </div>
+
+        <!-- ===== ACHIEVEMENTS & INTERESTS ===== -->
+        <div class="section-title">Achievements & Interests</div>
+        <div class="grid-2">
+
+            <div class="card">
+                <h3><i class='bx bx-trophy'></i> Achievements</h3>
+                <ul>
+                    <li>🥇 1st position – Block Level Mathematical Project Competition</li>
+                    <li>🧠 230+ DSA problems solved on LeetCode</li>
+                    <li>📚 70+ DSA problems solved on GeeksforGeeks</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3><i class='bx bx-heart'></i> Personal Interests</h3>
+                <div class="interests-wrap">
+                    <span class="interest-item"><i class='bx bx-run'></i> Volleyball</span>
+                    <span class="interest-item"><i class='bx bx-headphone'></i> Music</span>
+                    <span class="interest-item"><i class='bx bx-code-alt'></i> Coding</span>
+                    <span class="interest-item"><i class='bx bx-book'></i> Reading</span>
+                </div>
+                <p style="margin-top: 1.2rem; font-size:1.4rem; color:#9aaec9;">
+                    I enjoy playing volleyball, listening to music, and exploring new technologies.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- ===== CONTACT & CV ===== -->
+        <div class="section-title">Contact</div>
+        <div class="card" style="background:#1f2a3a; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:1.5rem;">
+
+            <div style="display:flex; flex-wrap:wrap; gap:1.2rem 2.2rem;">
+                <span style="font-size:1.5rem; color:#cbd5e1;">
+                    <i class='bx bx-phone' style="color:#0ef;"></i> +91-7027472954
+                </span>
+                <span style="font-size:1.5rem; color:#cbd5e1;">
+                    <i class='bx bx-envelope' style="color:#0ef;"></i> manoj99065@gmail.com
+                </span>
+                <span style="font-size:1.5rem; color:#cbd5e1;">
+                    <i class='bx bx-map' style="color:#0ef;"></i> Morni Hills, Panchkula, Haryana
+                </span>
+            </div>
+
+            <a href="Manoj_CV.pdf" download class="btn">
+                <i class='bx bx-download'></i> Download CV
+            </a>
+
+        </div>
+
+        <!-- ===== FOOTER ===== -->
+        <div style="margin-top: 2.5rem; text-align: center; font-size:1.3rem; color:#5a6f8a; border-top:1px solid #1f2a3a; padding-top:1.8rem;">
+            © 2026 Manoj Kumar · Built with <i class='bx bx-heart' style="color:#0ef;"></i> using HTML &amp; CSS
+        </div>
+
+    </div>
+
+</body>
+
+</html>
