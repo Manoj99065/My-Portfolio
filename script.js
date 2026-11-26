@@ -1,131 +1,128 @@
-const navs = document.querySelectorAll('.nav-list li');
-const cube = document.querySelector('.box');
-const sections = document.querySelectorAll('.section');
+// ============================================================
+// Portfolio – cube navigation, tabs, EmailJS contact form
+// ============================================================
+(() => {
+    const navs = [...document.querySelectorAll('.nav-list li')];
+    const cube = document.querySelector('.box');
+    const sections = [...document.querySelectorAll('.section')];
 
-const resumeLists = document.querySelectorAll('.resume-list');
-const resumeBoxs = document.querySelectorAll('.resume-box');
+    // Home (0) and Contact (4) share the front face of the cube.
+    const faceOf = [0, 1, 2, 3, 0];
+    let rotation = 0;
 
-const PortfolioLists = document.querySelectorAll('.portfolio-list');
-const portfolioBoxs = document.querySelectorAll('.portfolio-box');
-
-// Navbar actions + cube rotation
-navs.forEach((nav, idx) => {
-    nav.addEventListener('click', () => {
-
-        // ✅ FIX: Check karo ke active element exist karta hai ya nahi
-        const activeNav = document.querySelector('.nav-list li.active');
-        if (activeNav) {
-            activeNav.classList.remove('active');
-        }
-        nav.classList.add('active');
-
-        cube.style.transform = `rotateY(${idx * -90}deg)`;
-
-        // ✅ FIX: Check karo ke active section exist karta hai ya nahi
-        const activeSection = document.querySelector('.section.active');
-        if (activeSection) {
-            activeSection.classList.remove('active');
-        }
-        sections[idx].classList.add('active');
-
-        const array = Array.from(sections);
-        const arrSecs = array.slice(1, -1);
-
-        arrSecs.forEach(arrSec => {
-            if (arrSec.classList.contains('active')) {
-                // ✅ Agar koi section (1,2,3) active hai toh contact section mein action-contact add karo
-                sections[4].classList.add('action-contact');
-            }
+    function go(idx) {
+        navs.forEach((nav, i) => {
+            nav.classList.toggle('active', i === idx);
+            nav.setAttribute('aria-current', i === idx ? 'page' : 'false');
         });
 
-        if (sections[0].classList.contains('active')) {
-            sections[4].classList.remove('action-contact');
-        }
+        sections.forEach((sec, i) => {
+            sec.classList.toggle('active', i === idx);
+            sec.inert = i !== idx; // keeps hidden faces out of tab order
+        });
+
+        // Rotate by the shortest path to the target face
+        const target = -90 * faceOf[idx];
+        let delta = (((target - rotation) % 360) + 360) % 360;
+        if (delta > 180) delta -= 360;
+        rotation += delta;
+        cube.style.transform = `rotateY(${rotation}deg)`;
+
+        sections[idx].scrollTop = 0;
+    }
+
+    navs.forEach((nav, idx) => {
+        nav.tabIndex = 0;
+        nav.setAttribute('role', 'button');
+        nav.addEventListener('click', () => go(idx));
+        nav.addEventListener('keydown', e => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                go(idx);
+            }
+        });
     });
-});
 
-// Resume tab switching
-resumeLists.forEach((list, idx) => {
-    list.addEventListener('click', () => {
+    go(0);
 
-        const activeList = document.querySelector('.resume-list.active');
-        if (activeList) {
-            activeList.classList.remove('active');
+    // ---------- Tab switcher (scoped to one section) ----------
+    // Tabs and panels are matched by position *inside their own section*,
+    // so Resume and Portfolio can never interfere with each other.
+    function initTabs(sectionSelector) {
+        const section = document.querySelector(sectionSelector);
+        if (!section) return;
+
+        const tabBox = section.querySelector('.tab-box');
+        const lists = [...section.querySelectorAll('.tab-list')];
+        const panels = [...section.querySelectorAll('.tab-grid')];
+
+        function activate(idx) {
+            lists.forEach((l, i) => {
+                l.classList.toggle('active', i === idx);
+                l.setAttribute('aria-selected', i === idx ? 'true' : 'false');
+            });
+            panels.forEach((p, i) => p.classList.toggle('active', i === idx));
         }
-        list.classList.add('active');
 
-        const activeBox = document.querySelector('.resume-box.active');
-        if (activeBox) {
-            activeBox.classList.remove('active');
-        }
-        resumeBoxs[idx].classList.add('active');
-    });
-});
+        lists.forEach((list, idx) => {
+            list.tabIndex = 0;
+            list.setAttribute('role', 'tab');
+        });
 
-// Portfolio tab switching
-PortfolioLists.forEach((list, idx) => {
-    list.addEventListener('click', () => {
+        // One delegated listener per tab bar
+        tabBox.addEventListener('click', e => {
+            const tab = e.target.closest('.tab-list');
+            if (tab) activate(lists.indexOf(tab));
+        });
+        tabBox.addEventListener('keydown', e => {
+            if (e.key !== 'Enter' && e.key !== ' ') return;
+            const tab = e.target.closest('.tab-list');
+            if (!tab) return;
+            e.preventDefault();
+            activate(lists.indexOf(tab));
+        });
 
-        const activeList = document.querySelector('.portfolio-list.active');
-        if (activeList) {
-            activeList.classList.remove('active');
-        }
-        list.classList.add('active');
+        activate(0);
+    }
 
-        const activeBox = document.querySelector('.portfolio-box.active');
-        if (activeBox) {
-            activeBox.classList.remove('active');
-        }
-        portfolioBoxs[idx].classList.add('active');
-    });
-});
+    initTabs('#resume');
+    initTabs('#portfolio');
 
-// Contact section - default hide
-setTimeout(() => {
-    sections[4].classList.remove('active');
-}, 2000);
+    // ---------- Contact form (EmailJS) ----------
+    const form = document.getElementById('contactForm');
+    if (!form || !window.emailjs) return;
 
-// ============================================================
-// 2. CONTACT FORM - EMAILJS (FIXED - WITH BETTER ERROR LOGGING)
-// ============================================================
+    emailjs.init('AncCPv9c4B94ULauL'); // public key – safe to expose
 
-emailjs.init("AncCPv9c4B94ULauL");
+    const status = form.querySelector('.form-status');
+    const button = form.querySelector('button[type="submit"]');
 
-const contactForm = document.querySelector('.contact-form');
+    function setStatus(message, type) {
+        status.textContent = message;
+        status.className = 'form-status ' + (type || '');
+    }
 
-if (contactForm) {
-
-    contactForm.addEventListener('submit', function(event) {
-
+    form.addEventListener('submit', event => {
         event.preventDefault();
 
-        const button = contactForm.querySelector('button[type="submit"]');
-        const originalText = button.innerText;
-
-        button.innerText = "Sending...";
+        const originalHTML = button.innerHTML;
+        button.innerHTML = "<i class='bx bx-loader-alt bx-spin'></i> Sending...";
         button.disabled = true;
+        setStatus('', '');
 
-        emailjs.sendForm(
-                'service_z754x7p', // ✅ Service ID
-                'template_e7t9ddq', // ✅ Template ID
-                contactForm
-            )
-            .then(function(response) {
-                console.log("✅ Success:", response);
-                alert("✅ Message sent successfully!");
-                contactForm.reset();
-                button.innerText = originalText;
-                button.disabled = false;
+        emailjs
+            .sendForm('service_z754x7p', 'template_e7t9ddq', form)
+            .then(() => {
+                setStatus('Message sent successfully. I will get back to you soon!', 'ok');
+                form.reset();
             })
-            .catch(function(error) {
-                console.error("❌ EmailJS Error:", error);
-                console.log("Status:", error.status);
-                console.log("Text:", error.text);
-                alert("❌ Message failed to send. Please try again.\nError: " + (error.text || "Unknown error"));
-                button.innerText = originalText;
+            .catch(error => {
+                console.error('EmailJS error:', error);
+                setStatus('Message failed to send. ' + (error.text || 'Please try again.'), 'err');
+            })
+            .finally(() => {
+                button.innerHTML = originalHTML;
                 button.disabled = false;
             });
-
     });
-
-}
+})();

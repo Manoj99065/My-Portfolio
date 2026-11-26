@@ -4,591 +4,417 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Manoj Kumar – MERN Stack Developer and B.Tech CSE student. Portfolio of full-stack projects, skills and experience.">
+    <meta name="theme-color" content="#0a0f1c">
+    <title>Manoj Kumar | Full Stack Developer</title>
 
-
-    <title>Manoj Portfolio</title>
-
-    <!-- Boxicons -->
-
+    <!-- Fonts & icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
 
-    <!-- Your CSS -->
-    <link rel="stylesheet" href="style.css?v=3">
-    <!-- <link rel="stylesheet" href="sytle.css">
-     -->
-
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js">
-    </script>
-    <!-- <base href="/My-Portfolio/"> -->
+    <link rel="stylesheet" href="style.css?v=6">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
 </head>
 
-
 <body>
-    <!-- navbar -->
-    <nav class="nav">
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="nav" aria-label="Main navigation">
         <ul class="nav-list">
-            <li class="active">
-                <i class='bx bx-home-alt '></i>
-                <span class="tooltip">Home</span></li>
-            <li>
-                <i class='bx bx-user '></i>
-                <span class="tooltip">About</span>
-            </li>
-            <li>
-                <i class='bx bxs-comment-detail '></i>
-                <span class="tooltip">Resuame</span>
-            </li>
-            <li>
-                <i class='bx bxs-briefcase-alt-2 '></i>
-                <span class="tooltip">Portfolio</span>
-            </li>
-            <li>
-                <i class='bx bx-envelope '></i>
-                <span class="tooltip">Contact</span>
-            </li>
+            <li class="active" aria-label="Home"><i class='bx bx-home-alt'></i><span class="tooltip">Home</span></li>
+            <li aria-label="Resume"><i class='bx bx-file'></i><span class="tooltip">Resume</span></li>
+            <li aria-label="Portfolio"><i class='bx bx-briefcase-alt-2'></i><span class="tooltip">Portfolio</span></li>
+            <li aria-label="About"><i class='bx bx-user'></i><span class="tooltip">About</span></li>
+            <li aria-label="Contact"><i class='bx bx-envelope'></i><span class="tooltip">Contact</span></li>
         </ul>
     </nav>
 
-
     <div class="container">
-
         <div class="box">
-            <!-- home section -->
-            <section class="section home active">
-                <div class="home-info">
-                    <h3>Hello I'm</h3>
-                    <h1>Manoj Kumar</h1>
-                    <h3>Full Stack Developer</h3>
-                    <p class="desc">I'm a B.Tech CSE student and passionate MERN Stack Developer building secure, full‑stack web applications. With 300+ DSA problems solved and hands‑on experience in JWT/OAuth, REST APIs, and cloud deployment, I turn ideas into scalable
-                        digital solutions.</p>
 
-                    <!-- ===== CONTACT INFO (Phone & Email) ===== -->
-                    <div class="contact-info">
-                        <a href="">
-                            <i class='bx bx-phone'></i> +91-7027472954
-                        </a>
-                        <a href="">
-                            <i class='bx bx-envelope'></i> manoj99065@gmail.com
-                        </a>
-                    </div>
+            <!-- ===== HOME ===== -->
+            <section class="section home active" id="home">
+                <div class="pane">
+                    <div class="home-info">
+                        <span class="eyebrow"><span class="dot"></span> Available for opportunities</span>
+                        <h3>Hello, I'm</h3>
+                        <h1>Manoj Kumar</h1>
+                        <p class="role">Full Stack (MERN) Developer</p>
+                        <p class="desc">
+                            B.Tech CSE student who builds secure, scalable web applications with React, Node.js and MongoDB. Hands-on with JWT/OAuth authentication, REST APIs and cloud deployment, backed by 300+ DSA problems solved.
+                        </p>
 
-                    <!-- ===== BUTTONS & SOCIAL ICONS ===== -->
-                    <div class="btn-sci">
-                        <a href="Manoj_CV.pdf" download class="btn">Download CV</a>
-                        <div class="sci">
-                            <!-- About -->
-                            <a href="About.html" target="_blank">
-                                <i class='bx bx-user'></i>
-                                <span class="tooltip">About</span>
-                            </a>
-                            <!-- GitHub -->
-                            <a href="https://github.com/Manoj99065" target="_blank">
-                                <i class='bx bxl-github'></i>
-                                <span class="tooltip">GitHub</span>
-                            </a>
-                            <!-- LinkedIn -->
-                            <a href="https://www.linkedin.com/in/manoj-kumar-86a7a4320" target="_blank">
-                                <i class='bx bxl-linkedin'></i>
-                                <span class="tooltip">LinkedIn</span>
-                            </a>
-                            <!-- LeetCode (Font Awesome) -->
-                            <a href="https://leetcode.com/u/Manoj_Rana_123/" target="_blank">
-                                <i class='bx bx-code-alt'></i>
-
-
-                                <i class="fa-brands fa-leetcode"></i>
-                                <span class="tooltip">LeetCode</span>
-                            </a>
-                            <!-- YouTube -->
-                            <a href="https://www.youtube.com/@technicalinformation-xi2cd" target="_blank">
-                                <i class='bx bxl-youtube'></i>
-                                <span class="tooltip">YouTube</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="img-wrapper">
-                    <div class="img-box home-img">
-                        <img src="assets/Manoj.jpg" alt="image">
-                    </div>
-                </div>
-            </section>
-
-
-
-
-            <!-- about section -->
-            <section class="section about">
-                <div class="img-wrapper">
-                    <div class="img-box about-img">
-                        <img src="assets/Manoj.jpg" alt="">
-
-                    </div>
-                </div>
-
-
-                <div class="about-info">
-                    <h2 class="title">About Me</h2>
-                    <h3>Full Stack Developer</h3>
-                    <p class="desc"> I'm Manoj Kumar – a passionate Computer Science Engineering student and dedicated Full Stack Developer with a strong academic foundation and hands-on project experience. Currently pursuing my B.Tech in Computer Science and Engineering
-                        (Lateral Entry) from Guru Jambheshwar University of Science and Technology, Hisar, I bring a unique blend of theoretical knowledge and practical expertise to every project I undertake. My journey began with a 3-year Polytechnic
-                        Diploma in Computer Engineering from HSBTE Government Polytechnic, Morni Hills, where I achieved an impressive 87% overall. This experience laid a solid foundation in programming languages like C, C++, and Python, and sparked my
-                        passion for web development and software engineering. I specialize in the MERN stack (MongoDB, Express, React, Node.js) and have built impactful projects including a full-stack real-estate marketplace with JWT authentication, Google
-                        OAuth, and Cloudinary integration, and an AI-powered voice assistant using Python libraries like SpeechRecognition. My problem-solving skills are backed by 300+ Data Structures & Algorithms problems solved on LeetCode and GeeksforGeeks.
-                        Beyond coding, I'm a team player with excellent communication skills, always eager to learn new technologies and tackle real-world challenges. I believe in writing clean, modular code that makes a difference, and I'm passionate
-                        about creating digital solutions that are both scalable and user-centric.</p>
-                    <a href="About.html" target="_blank" class="btn">
-                        <i class='bx bx-user'></i> About
-                    </a>
-                </div>
-            </section>
-
-
-
-            <!-- resume(expreience,skills, education)section -->
-            <section class="section resume">
-                <h2 class="title">Resume</h2>
-                <div class="tab-box">
-
-                    <div class="tab-list resume-list active">
-                        <h3>Experience</h3>
-                    </div>
-
-                    <div class="tab-list resume-list">
-                        <h3>skills</h3>
-                    </div>
-
-                    <div class="tab-list resume-list">
-                        <h3>Education</h3>
-                    </div>
-                </div>
-
-                <div class="tab-wrapper">
-
-                    <div class="tab-grid resume-box experience active">
-                        <div class="tab-item resume-item">
-                            <h4>2023</h4>
-                            <h4>Python</h4>
-                            <h4>JARVIS - Voice SpeechRecognition</h4>
-                            <p>Developed adesktop voice assistant using Python libraries like SpeechRecognition and pyttsx3. Integrated speech-to-text and text-to-speech for web browsing, system control, and real-time information retrieval.
-                                <br><br><br>
-                            </p>
-
+                        <div class="contact-info">
+                            <a href="tel:+917027472954"><i class='bx bx-phone'></i> +91-7027472954</a>
+                            <a href="mailto:manoj99065@gmail.com"><i class='bx bx-envelope'></i> manoj99065@gmail.com</a>
                         </div>
 
-
-
-                        <div class="tab-item resume-item">
-                            <h4>2025</h4>
-                            <h4>Python-AI</h4>
-                            <h4>JARVIS AI- Voice SpeechRecognition</h4>
-                            <p>
-                                Developed an AI-powered desktop voice assistant using Python libraries like SpeechRecognition and pyttsx3. Integrated speech-to-text and text-to-speech for web browsing, system control, and real-time information retrieval.
-                                <br><br><br>
-                            </p>
-                        </div>
-
-
-                        <div class="tab-item resume-item">
-                            <h4>2026</h4>
-                            <h4>Full Stack Developer (Project)</h4>
-                            <h4>MERN Stack Application</h4>
-                            <p>Built modular and scalable MERN stack applications with CRUD operations, REST APIs, and secure authentication. Deployed on Render with optimized backend architecture using Express.js and MongoDB.<br><br><br></p>
-                        </div>
-
-                        <div class="tab-item resume-item">
-                            <h4>2026</h4>
-                            <h4>My PortFolio</h4>
-                            <h4>Front End</h4>
-                            <p>Built a fully responsive personal portfolio website using HTML5, CSS3, and JavaScript. Features include smooth scrolling, interactive animations, tab-based navigation, and a modern UI with dark theme. Optimized for all devices
-                                with a clean, professional layout.<br><br></p>
-                        </div>
-                    </div>
-
-
-
-
-
-
-
-                    <div class="tab-grid resume-box skills">
-                        <div class="tab-item resume-item">
-                            <i class='bx bx-user'></i>
-                            <p>HTML</p>
-                        </div>
-                        <div class="tab-item resume-item">
-                            <i class='bx bxl-css3'></i>
-                            <p>css</p>
-                        </div>
-
-                        <div class="tab-item resume-item">
-                            <i class='bx bxl-javascript'></i>
-                            <p>Javascript</p>
-                        </div>
-                        <div class="tab-item resume-item">
-                            <i class='bx bxl-tailwind-css'></i>
-                            <p>Tailwind.CSS</p>
-                        </div>
-
-
-
-                        <div class="tab-item resume-item">
-                            <i class='bx bxl-nodejs'></i>
-                            <p>Node.js</p>
-                        </div>
-                        <div class="tab-item resume-item">
-                            <i class='bx bxl-c-plus-plus'></i>
-                            <p>c++</p>
-                        </div>
-                        <div class="tab-item resume-item">
-                            <i class='bx bx-data'></i>
-                            <p>python</p>
-                        </div>
-
-                        <div class="tab-item resume-item">
-                            <i class='bx bxl-c-plus-plus'></i>
-                            <p>Mysql</p>
-                        </div>
-                        <div class="tab-item resume-item">
-
-                            <i class='bx bxl-java'></i>
-                            <p>Java</p>
-                        </div>
-                        <div class="tab-item resume-item">
-                            <i class='bx bx-data'></i>
-                            <p>DSA problem solving</p>
-                        </div>
-
-                        <div class="tab-item resume-item">
-                            <i class='bx bxl-figma'></i>
-                            <p>figma</p>
-                        </div>
-
-
-
-                        <div class="tab-item resume-item">
-                            <i class='bx bxl-react'></i>
-                            <p>React.js</p>
-                        </div>
-
-
-
-                        <div class="tab-item resume-item">
-                            <i class='bx bxl-bootstrap'></i>
-                            <p>Bootstrap</p>
-                        </div>
-
-
-
-
-
-                        <div class="tab-item resume-item">
-                            <i class='bx bxl-nodejs'></i>
-                            <p>Node.js</p>
-                        </div>
-
-
-
-
-
-                        <div class="tab-item resume-item">
-                            <i class='bx bxl-python'></i>
-                            <p>Python</p>
-                        </div>
-
-
-
-                        <div class="tab-item resume-item">
-                            <i class='bx bxs-flask'></i>
-                            <p>.NET</p>
-                        </div>
-
-                        <div class="tab-item resume-item">
-                            <i class='bx bxl-mongodb'></i>
-                            <p>MongoDB</p>
-                        </div>
-
-                        <div class="tab-item resume-item">
-                            <i class='bx bxl-postgresql'></i>
-                            <p>PostgreSQL</p>
-                        </div>
-
-
-
-                        <div class="tab-item resume-item">
-                            <i class='bx bxl-figma'></i>
-                            <p>Figma</p>
-                        </div>
-                    </div>
-
-                    <div class="tab-grid resume-box education">
-                        <div class="tab-item resume-item">
-                            <h4>2018-2019</h4>
-                            <h4>10 class</h4>
-                            <h4>GSSS Koti(134205)</h4>
-                            <!-- <h4>HBSE</h4> -->
-
-                            <p>Completed secondary education from Government Senior Secondary School, Koti, Block Morni Hills, Panchkula, Haryana. Board: HBSE (Haryana Board of School Education).</p>
-                            <p>Education TEST</p>
-                        </div>
-
-                        <div class="tab-item resume-item">
-                            <h4>2020-2021</h4>
-                            <h4>12 class</h4>
-                            <h4>GSSS Koti(134205)</h4>
-                            <p>Completed senior secondary education from Government Senior Secondary School, Koti, Block Morni Hills, Panchkula, Haryana. Board: HBSE (Haryana Board of School Education).</p>
-                            <p>Education TEST</p>
-                        </div>
-
-                        <div class="tab-item resume-item">
-                            <h4>2021-2024</h4>
-                            <h4>Polytechnic Diploma</h4>
-                            <h4>Computer Engineering</h4>
-                            <p>Completed 3-year Diploma in Computer Engineering from HSBTE Government Polytechnic, Morni Hills, Panchkula, Haryana. Achieved 87% overall.</p>
-                            <p>Education TEST</p>
-                        </div>
-
-
-                        <div class="tab-item resume-item">
-
-
-
-                            <h4>2024-2027</h4>
-                            <h4>B.Tech (Lateral Entry)</h4>
-                            <h4>Computer Science & Engineering</h4>
-                            <p>Pursuing B.Tech in Computer Science and Engineering (Lateral Entry) from Guru Jambheshwar University of Science and Technology, Hisar, Haryana.<br><br><br>
-                            </p>
-                            <p>Education TEST</p>
-                        </div>
-
-
-                        <div class="tab-item resume-item">
-                            <h4>2023</h4>
-                            <h4> Core python</h4>
-                            <h4>Speed Techno, Chandigarh</h4>
-                            <p>Completed Python internship at Speed Techno, Chandigarh. Developed automation scripts, data processing tools, and built "JARVIS" – an AI voice assistant using SpeechRecognition and pyttsx3 for speech-to-text and text-to-speech.
-                                Integrated web browsing, system control, YouTube, and weather updates.
-
-                                <p>Education TEST</p>
-                        </div>
-
-                        <div class="tab-item resume-item">
-                            <h4>2025</h4>
-                            <h4>The Skill boost</h4>
-                            <h4>python , Webdev</h4>
-                            <p>Built a modern real‑estate marketplace using the MERN stack (MongoDB, Express, React, Node.js). Implemented JWT authentication for secure user access and Google OAuth for social login.
-                                <br><br></p>
-                            <p>Education TEST</p>
-                        </div>
-
-
-                    </div>
-                </div>
-            </section>
-
-
-
-            <!-- portfolio section -->
-            <section class="section portfolio">
-                <h2 class="title">Portfolio</h2>
-
-                <div class="tab-box">
-                    <div class="tab-list portfolio-list active">
-                        <h3>MY Work</h3>
-                    </div>
-
-                    <div class="tab-list portfolio-list">
-                        <h3>My Service</h3>
-                    </div>
-                </div>
-
-
-
-                <div class="tab-wrapper">
-
-                    <!-- Work Box -->
-                    <div class="tab-grid portfolio-box work active">
-
-                        <!-- Card 1 -->
-                        <div class="tab-item portfolio-item">
-                            <div class="work-img">
-                                <img src="assets/bannerimage-Dmolo7U3.png" alt="">
+                        <div class="btn-sci">
+                            <a href="Manoj_CV.pdf" download class="btn"><i class='bx bx-download'></i> Download CV</a>
+                            <div class="sci">
+                                <a href="About.html" aria-label="About page"><i class='bx bx-user'></i><span class="tooltip">About</span></a>
+                                <a href="https://github.com/Manoj99065" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i><span class="tooltip">GitHub</span></a>
+                                <a href="https://www.linkedin.com/in/manoj-kumar-86a7a4320" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i><span class="tooltip">LinkedIn</span></a>
+                                <a href="https://leetcode.com/u/Manoj_Rana_123/" target="_blank" rel="noopener" aria-label="LeetCode"><i class='bx bx-code-alt'></i><span class="tooltip">LeetCode</span></a>
+                                <a href="https://codeforces.com/profile/manoj99065" target="_blank" rel="noopener" aria-label="Codeforces"><svg class="cf-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="9" width="5" height="12" rx="1.2"/><rect x="9.5" y="3" width="5" height="18" rx="1.2"/><rect x="17" y="12" width="5" height="9" rx="1.2"/></svg><span class="tooltip">Codeforces</span></a>
                             </div>
-                            <div class="work-info">
-                                <h4>Full Stack</h4>
-                                <p>RealEstate Full Stack Project.</p>
-                                <div class="tech-uses">
-                                    <p>React,Node.js,javascript,tailwindCSS,Mongo DB</p>
+                        </div>
+
+                        <div class="stats">
+                            <div><strong>500+</strong><span>DSA problems solved</span></div>
+                            <div><strong>2</strong><span>Full projects shipped</span></div>
+                            <div><strong>Full Stack</strong><span>Core stack</span></div>
+                        </div>
+                    </div>
+
+                    <div class="img-wrapper">
+                        <div class="img-box home-img">
+                            <img src="assets/Manoj.jpg" alt="Portrait of Manoj Kumar">
+                        </div>
+                    </div>
+                </div>
+                <!-- /.pane -->
+            </section>
+
+            <!-- ===== RESUME ===== -->
+            <section class="section resume" id="resume">
+                <div class="pane">
+                    <h2 class="title">Resume</h2>
+
+                    <div class="tab-box">
+                        <div class="tab-list resume-list active">
+                            <h3>Experience</h3>
+                        </div>
+                        <div class="tab-list resume-list">
+                            <h3>Skills</h3>
+                        </div>
+                        <div class="tab-list resume-list">
+                            <h3>Education</h3>
+                        </div>
+                    </div>
+
+                    <div class="tab-wrapper">
+
+                        <!-- Experience -->
+                        <div class="tab-grid resume-box experience active">
+                            <article class="tab-item resume-item">
+                                <span class="item-date">2023</span>
+                                <h4 class="item-title">Python Intern</h4>
+                                <span class="item-sub">Speed Techno, Chandigarh</span>
+                                <p>Built automation scripts and data-processing tools, and developed JARVIS, a desktop voice assistant using SpeechRecognition and pyttsx3 with web browsing, system control and weather updates.</p>
+                            </article>
+
+                            <article class="tab-item resume-item">
+                                <span class="item-date">2025</span>
+                                <h4 class="item-title">Web Development Training</h4>
+                                <span class="item-sub">The Skill Boost · Python &amp; Web Dev</span>
+                                <p>Built a real-estate marketplace on the MERN stack with JWT authentication and Google OAuth social login.</p>
+                            </article>
+
+                            <article class="tab-item resume-item">
+                                <span class="item-date">2026</span>
+                                <h4 class="item-title">Full Stack Developer (Projects)</h4>
+                                <span class="item-sub">MERN Stack Applications</span>
+                                <p>Built modular, scalable apps with CRUD operations, REST APIs and secure authentication. Deployed on Render with an optimised Express.js and MongoDB backend.</p>
+                            </article>
+
+                            <article class="tab-item resume-item">
+                                <span class="item-date">2026</span>
+                                <h4 class="item-title">Personal Portfolio</h4>
+                                <span class="item-sub">Front End · HTML, CSS, JavaScript</span>
+                                <p>Responsive portfolio with a 3D cube navigation, tabbed sections and a working contact form powered by EmailJS.</p>
+                            </article>
+                        </div>
+
+                        <!-- Skills -->
+                        <div class="tab-grid resume-box skills">
+                            <div class="tab-item skill-group">
+                                <h4><i class='bx bx-code-alt'></i> Languages</h4>
+                                <ul class="chips">
+                                    <li>C++</li>
+                                    <li>C</li>
+                                    <li>Python</li>
+                                    <li>Java</li>
+                                    <li>JavaScript</li>
+                                </ul>
+                            </div>
+                            <div class="tab-item skill-group">
+                                <h4><i class='bx bx-layout'></i> Frontend</h4>
+                                <ul class="chips">
+                                    <li>React.js</li>
+                                    <li>HTML5</li>
+                                    <li>CSS3</li>
+                                    <li>Tailwind CSS</li>
+                                    <li>Bootstrap</li>
+                                </ul>
+                            </div>
+                            <div class="tab-item skill-group">
+                                <h4><i class='bx bx-server'></i> Backend &amp; Databases</h4>
+                                <ul class="chips">
+                                    <li>Node.js</li>
+                                    <li>Express.js</li>
+                                    <li>REST APIs</li>
+                                    <li>MongoDB</li>
+                                    <li>MySQL</li>
+                                </ul>
+                            </div>
+                            <div class="tab-item skill-group">
+                                <h4><i class='bx bx-wrench'></i> Tools</h4>
+                                <ul class="chips">
+                                    <li>Git</li>
+                                    <li>GitHub</li>
+                                    <li>VS Code</li>
+                                    <li>Figma</li>
+                                    <li>Render</li>
+                                </ul>
+                            </div>
+                            <div class="tab-item skill-group">
+                                <h4><i class='bx bx-brain'></i> Core Subjects</h4>
+                                <ul class="chips">
+                                    <li>Data Structures</li>
+                                    <li>Algorithms</li>
+                                    <li>OOP (Java)</li>
+                                    <li>DBMS</li>
+                                    <li>Computer Networks</li>
+                                </ul>
+                            </div>
+                            <div class="tab-item skill-group">
+                                <h4><i class='bx bx-group'></i> Soft Skills</h4>
+                                <ul class="chips">
+                                    <li>Teamwork</li>
+                                    <li>Communication</li>
+                                    <li>Adaptability</li>
+                                    <li>Time Management</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Education -->
+                        <div class="tab-grid resume-box education">
+                            <article class="tab-item resume-item">
+                                <span class="item-date">2024 – 2027</span>
+                                <h4 class="item-title">B.Tech (Lateral Entry), CSE</h4>
+                                <span class="item-sub">Guru Jambheshwar University, Hisar</span>
+                                <p>Computer Science &amp; Engineering with focus on DSA, DBMS, OOP, Computer Networks and Software Engineering.</p>
+                            </article>
+
+                            <article class="tab-item resume-item">
+                                <span class="item-date">2021 – 2024</span>
+                                <h4 class="item-title">Diploma in Computer Engineering</h4>
+                                <span class="item-sub">HSBTE Govt. Polytechnic, Morni Hills</span>
+                                <p>3-year diploma with 87% overall. Built the foundation in C, C++ and Python.</p>
+                            </article>
+
+                            <article class="tab-item resume-item">
+                                <span class="item-date">2021</span>
+                                <h4 class="item-title">Senior Secondary (12th)</h4>
+                                <span class="item-sub">GSSS Koti · HBSE</span>
+                                <p>Block Morni Hills, Panchkula, Haryana. Scored 90%.</p>
+                            </article>
+
+                            <article class="tab-item resume-item">
+                                <span class="item-date">2019</span>
+                                <h4 class="item-title">Secondary (10th)</h4>
+                                <span class="item-sub">GSSS Koti · HBSE</span>
+                                <p>Block Morni Hills, Panchkula, Haryana. Scored 76%.</p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+                <!-- /.pane -->
+            </section>
+
+            <!-- ===== PORTFOLIO ===== -->
+            <section class="section portfolio" id="portfolio">
+                <div class="pane">
+                    <h2 class="title">Portfolio</h2>
+
+                    <div class="tab-box">
+                        <div class="tab-list portfolio-list active">
+                            <h3>My Work</h3>
+                        </div>
+                        <div class="tab-list portfolio-list">
+                            <h3>Services</h3>
+                        </div>
+                    </div>
+
+                    <div class="tab-wrapper">
+
+                        <!-- Work -->
+                        <div class="tab-grid portfolio-box work active">
+
+                            <article class="tab-item portfolio-item project-card">
+                                <div class="work-img"><img src="assets/bannerimage-Dmolo7U3.png" alt="Real Estate Marketplace preview"></div>
+                                <div class="work-body">
+                                    <h4>Real Estate Marketplace</h4>
+                                    <p>Full-stack platform with JWT auth, Google OAuth, advanced search filters and Cloudinary image uploads. Deployed on Render.</p>
+                                    <ul class="tags">
+                                        <li>React</li>
+                                        <li>Node.js</li>
+                                        <li>Express</li>
+                                        <li>MongoDB</li>
+                                        <li>Tailwind</li>
+                                    </ul>
+                                    <div class="card-links">
+                                        <a href="https://github.com/Manoj99065/Real_Estate_project" target="_blank" rel="noopener"><i class='bx bxl-github'></i> Code</a>
+                                        <a class="live" href="real-estate-project-livid-one.vercel.app" target="_blank" rel="noopener"><i class='bx bx-link-external'></i> Live</a>
+                                    </div>
                                 </div>
-                                <div class="portfolio-icon work-icon">
-                                    <a href="#"><i class='bx bx-left-arrow-alt'></i></a>
-                                    <a href="https://github.com/Manoj99065/Real_Estate_project"><i class='bx bxl-github'></i></a>
+                            </article>
+
+                            <article class="tab-item portfolio-item project-card">
+                                <div class="work-img placeholder"><i class='bx bx-microphone'></i></div>
+                                <div class="work-body">
+                                    <h4>JARVIS Voice Assistant</h4>
+                                    <p>Desktop voice assistant with speech-to-text and text-to-speech for web browsing, system control, weather and real-time information.</p>
+                                    <ul class="tags">
+                                        <li>Python</li>
+                                        <li>SpeechRecognition</li>
+                                        <li>pyttsx3</li>
+                                    </ul>
+                                    <div class="card-links">
+                                        <a href="https://github.com/Manoj99065/Jarvis-AI-Voice-Assistant" target="_blank" rel="noopener"><i class='bx bxl-github'></i> Code</a>
+                                        <a href="" target="_blank" rel="noopener"><i class='bx bx-link-external'></i> Live</a>
+
+                                    </div>
                                 </div>
-                            </div>
+                            </article>
+
+                            <article class="tab-item portfolio-item project-card">
+                                <div class="work-img"><img src="assets/developer.png" alt="Portfolio website preview"></div>
+                                <div class="work-body">
+                                    <h4>Personal Portfolio</h4>
+                                    <p>Responsive portfolio with 3D cube navigation, tabbed content and an EmailJS-powered contact form.</p>
+                                    <ul class="tags">
+                                        <li>HTML5</li>
+                                        <li>CSS3</li>
+                                        <li>JavaScript</li>
+                                        <li>EmailJS</li>
+                                    </ul>
+                                    <div class="card-links">
+
+                                        <a href="https://github.com/Manoj99065/My-Portfolio" target="_blank" rel="noopener"><i class='bx bxl-github'></i> Code</a>
+                                        <a href="https://manoj99065.github.io/My-Portfolio/" target="_blank" rel="noopener"><i class='bx bx-link-external'></i> Live</a>
+                                    </div>
+                                </div>
+                            </article>
                         </div>
 
+                        <!-- Services -->
+                        <div class="tab-grid portfolio-box service">
+                            <article class="tab-item portfolio-item">
+                                <div class="service-icon"><i class='bx bx-code-alt'></i></div>
+                                <h4>Web Development</h4>
+                                <p>Responsive, user-friendly websites using HTML5, CSS3, JavaScript and React.js.</p>
+                            </article>
+                            <article class="tab-item portfolio-item">
+                                <div class="service-icon"><i class='bx bxl-react'></i></div>
+                                <h4>MERN Stack Apps</h4>
+                                <p>Full-stack applications with MongoDB, Express, React and Node.js, JWT authentication and REST APIs.</p>
+                            </article>
+                            <article class="tab-item portfolio-item">
+                                <div class="service-icon"><i class='bx bxl-python'></i></div>
+                                <h4>Python &amp; Automation</h4>
+                                <p>Automation scripts, desktop tools and AI-powered assistants built with Python.</p>
+                            </article>
+                            <article class="tab-item portfolio-item">
+                                <div class="service-icon"><i class='bx bxs-paint'></i></div>
+                                <h4>UI/UX Design</h4>
+                                <p>Clean, intuitive interfaces designed and prototyped in Figma.</p>
+                            </article>
+                            <article class="tab-item portfolio-item">
+                                <div class="service-icon"><i class='bx bx-devices'></i></div>
+                                <h4>Responsive Design</h4>
+                                <p>Layouts that work on every screen using CSS Grid, Flexbox and Tailwind CSS.</p>
+                            </article>
+                            <article class="tab-item portfolio-item">
+                                <div class="service-icon"><i class='bx bx-brain'></i></div>
+                                <h4>DSA &amp; Problem Solving</h4>
+                                <p>300+ problems solved on LeetCode and GeeksforGeeks in C++, Python and Java.</p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+                <!-- /.pane -->
+            </section>
 
-
-                        <!-- Card 2 -->
-                        <div class="tab-item portfolio-item">
-                            <div class="work-img">
-                                <img src="assets/developer.png" alt="">
-                            </div>
-                            <div class="work-info">
-                                <h4>Frontend Project</h4>
-                                <p>HTML,CSS,J</p>
-                                <div class="tech-uses">
-                                    <p>HTML5, CSS3, JavaScript</p>
-                                </div>
-                                <div class="portfolio-icon work-icon">
-                                    <a href="https://manoj99065.github.io/My-Portfolio/"><i class='bx bx-left-arrow-alt'></i></a>
-                                    <a href="https://github.com/Manoj99065/My-Portfolio"><i class='bx bxl-github'></i></a>
-                                </div>
-                            </div>
+            <!-- ===== ABOUT ===== -->
+            <section class="section about" id="about">
+                <div class="pane">
+                    <div class="img-wrapper">
+                        <div class="img-box about-img">
+                            <img src="assets/Manoj.jpg" alt="Manoj Kumar">
                         </div>
                     </div>
 
+                    <div class="about-info">
+                        <h2 class="title">About Me</h2>
+                        <h3>Full Stack Developer &amp; Problem Solver</h3>
+                        <p class="desc">
+                            I'm a Computer Science student pursuing my B.Tech (Lateral Entry) at Guru Jambheshwar University of Science and Technology, Hisar, after a 3-year Diploma in Computer Engineering from HSBTE Government Polytechnic, Morni Hills.
+                        </p>
+                        <p class="desc">
+                            I specialise in the MERN stack and enjoy turning ideas into clean, modular and user-centric products, from a real-estate marketplace with JWT and Google OAuth to an AI-powered Python voice assistant.
+                        </p>
 
+                        <ul class="about-points">
+                            <li><i class='bx bx-check-circle'></i> Secure authentication, REST APIs and cloud deployment on Render</li>
+                            <li><i class='bx bx-check-circle'></i> 300+ DSA problems solved on LeetCode and GeeksforGeeks</li>
+                            <li><i class='bx bx-check-circle'></i> 1st position, Block-level Mathematical Project Competition</li>
+                        </ul>
 
-
-
-
-
-                    <!-- Service Box -->
-                    <div class="tab-grid portfolio-box service">
-
-                        <!-- Web Development -->
-                        <div class="tab-item portfolio-item">
-                            <div class="portfolio-icon service-icon">
-                                <i class='bx bx-code-alt icon'></i>
-                                <a href="#"><i class="bx bx-arrow-back"></i></a>
-                            </div>
-                            <h4>Web Development</h4>
-                            <p>Building responsive, user-friendly websites using HTML5, CSS3, JavaScript, and React.js.<br><br><br><br></p>
-                        </div>
-
-                        <div class="tab-item portfolio-item">
-                            <div class="portfolio-icon service-icon">
-                                <i class='bx bxl-react icon'></i>
-                                <a href="#"><i class="bx bx-arrow-back"></i></a>
-                            </div>
-                            <h4>MERN Stack Development</h4>
-                            <p>Full-stack web apps using MongoDB, Express, React, and Node.js with JWT authentication and REST APIs.<br><br>
-                            </p>
-                        </div>
-
-
-                        <div class="tab-item portfolio-item">
-                            <div class="portfolio-icon service-icon">
-                                <i class='bx bx-palette icon'></i>
-                                <a href="#"><i class="bx bx-arrow-back"></i></a>
-                            </div>
-                            <h4>Graphic Design</h4>
-                            <p>Creative visual design for branding, social media posts, banners, and marketing materials.
-                                <br><br><br></p><br>
-                        </div>
-
-
-                        <div class="tab-item portfolio-item">
-                            <div class="portfolio-icon service-icon">
-                                <i class='bx bxs-paint icon'></i>
-                                <a href="#"><i class="bx bx-arrow-back"></i></a>
-                            </div>
-                            <h4>UI/UX Design</h4>
-                            <p>Designing intuitive user interfaces with seamless experiences using Figma and design tools.
-                                <br><br></p><br><br><br>
-                            </p>
-                        </div>
-
-                        <div class="tab-item portfolio-item">
-                            <div class="portfolio-icon service-icon">
-                                <i class='bx bx-slideshow icon'></i>
-                                <a href="#"><i class="bx bx-arrow-back"></i></a>
-                            </div>
-                            <h4>Video Editing</h4>
-                            <p>Professional video editing for YouTube, promotional videos, and social media reels with visual effects.<br><br><br></p>
-                        </div>
-
-                        <div class="tab-item portfolio-item">
-                            <div class="portfolio-icon service-icon">
-                                <i class='bx bxl-python icon'></i>
-                                <a href="#"><i class="bx bx-arrow-back"></i></a>
-                            </div>
-                            <h4>Python Development</h4>
-                            <p>Building Python applications, automation scripts, and AI-powered solutions with SpeechRecognition.
-                                <br><br></p>
-                        </div>
-                        <div class="tab-item portfolio-item">
-                            <div class="portfolio-icon service-icon">
-                                <i class='bx bx-devices icon'></i>
-                                <a href="#"><i class="bx bx-arrow-back"></i></a>
-                            </div>
-                            <h4>Responsive Design</h4>
-                            <p>Creating websites that look perfect on all devices using CSS Grid, Flexbox, and Tailwind CSS.<br><br><br></p>
-                        </div>
-
-                        <div class="tab-item portfolio-item">
-                            <div class="portfolio-icon service-icon">
-                                <i class='bx bx-brain icon'></i>
-                                <a href="#"><i class="bx bx-arrow-back"></i></a>
-                            </div>
-                            <h4>DSA & Problem Solving</h4>
-                            <p>300+ problems solved on LeetCode & GeeksforGeeks with expertise in C++, Python, and Java.<br><br></p>
-                        </div>
-
-                        <div class="tab-item portfolio-item">
-                            <div class="portfolio-icon service-icon">
-                                <i class='bx bx-signal-5 icon'></i>
-                                <a href="#"><i class="bx bx-arrow-back"></i></a>
-                            </div>
-                            <h4>SEO Optimization</h4>
-                            <p>Improving website visibility with on-page/off-page SEO strategies, meta tags, and performance.<br>
-                                <br><br><br></p>
-                        </div>
-
-
+                        <a href="About.html" class="btn"><i class='bx bx-user'></i> Full Profile</a>
                     </div>
-
-
                 </div>
+                <!-- /.pane -->
             </section>
 
+            <!-- ===== CONTACT ===== -->
+            <section class="section contact" id="contact">
+                <div class="pane">
+                    <h2 class="title">Contact</h2>
 
-
-
-
-            <!-- ===== CONTACT SECTION ===== -->
-            <section class="section contact action">
-                <h2 class="title">Contact</h2>
-                <div class="contact-wrapper">
-                    <form action="" class="contact-form" id="contactForm">
-                        <h3>Let's work Together!</h3>
-                        <div class="field-box">
-                            <input type="text" name="name" id="name" placeholder="Full Name" required>
-                            <input type="email" name="email" id="email" placeholder="Email Address" required>
-                            <input type="tel" name="phone" id="phone" placeholder="Phone Number" required>
-                            <input type="text" name="subject" id="subject" placeholder="Email Subject" required>
-                            <textarea name="message" id="message" placeholder="Message" required></textarea>
+                    <div class="contact-wrapper">
+                        <div class="contact-side">
+                            <h3>Let's connect</h3>
+                            <p>Have a project, internship or opportunity in mind? Send me a message and I'll get back to you soon.</p>
+                            <ul>
+                                <li><i class='bx bx-envelope'></i> <a href="mailto:manoj99065@gmail.com">manoj99065@gmail.com</a></li>
+                                <li><i class='bx bx-phone'></i> <a href="tel:+917027472954">+91-7027472954</a></li>
+                                <li><i class='bx bx-map'></i> Morni Hills, Panchkula, Haryana</li>
+                            </ul>
+                            <div class="sci">
+                                <a href="https://github.com/Manoj99065" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                                <a href="https://www.linkedin.com/in/manoj-kumar-86a7a4320" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                                <a href="https://leetcode.com/u/Manoj_Rana_123/" target="_blank" rel="noopener" aria-label="LeetCode"><i class='bx bx-code-alt'></i></a>
+                            </div>
                         </div>
-                        <div class="contact-btn">
-                            <button type="submit" class="btn">Send Message</button>
-                        </div>
-                    </form>
+
+                        <form class="contact-form" id="contactForm">
+                            <h3>Send a message</h3>
+                            <div class="field-box">
+                                <input type="text" name="name" placeholder="Full Name" aria-label="Full name" required>
+                                <input type="email" name="email" placeholder="Email Address" aria-label="Email address" required>
+                                <input type="tel" name="phone" placeholder="Phone Number" aria-label="Phone number" required>
+                                <input type="text" name="subject" placeholder="Subject" aria-label="Subject" required>
+                                <textarea name="message" placeholder="Your message" aria-label="Message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn"><i class='bx bx-send'></i> Send Message</button>
+                            <p class="form-status" role="status" aria-live="polite"></p>
+                        </form>
+                    </div>
                 </div>
+                <!-- /.pane -->
             </section>
 
-            <!-- </div> -->
+        </div>
+        <!-- /.box -->
+    </div>
+    <!-- /.container -->
 
-
-
-
-
-            <!-- javascrpt file script -->
-
-
-            <script src="script.js"></script>
-
+    <script src="script.js?v=6"></script>
 </body>
 
 </html>
